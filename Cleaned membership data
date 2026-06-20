@@ -1,0 +1,71 @@
+Member ID,Last name,First name,Address 1,Address 2,Address 3,Address 4,Address 5,Dues amount,Membership valid through,Member type,Certification
+100011,Tsao,Danny,27 Wu Tzu St,Tamshui 251,,Taiwan,,200.0,2021-03-25,Professional Member,CLTD
+100012,Lei,Colleen,88 6th Avenue Teda,Tianjin,,China,300457,500.0,2023-10-12,Corporate Member,
+100013,Roth,Nancy,Hoefenstrasse 31,Muehlethal,,Switzerland,4812,100.0,2023-01-11,Student Associate,"CSCP, CLTD"
+100014,Meneses Contreras,Karl-Oscar,Poniente 134 Ste. 740,Mexico,DIF,Mexico,02300,500.0,2021-02-16,Corporate Member,
+100015,Nunez,Helmut,Andador Pinos 345,Zapopan,JAL,Mexico,45235,200.0,2023-07-29,Professional Member,
+100016,Fitzpatrick,Dmitry,22 Hemingford Pl,Whitby,ON,Canada,L1R 1G1,100.0,2007-12-15,Student Associate,"CSCP, CPIM"
+100017,Andreu,Leya,Nevada de Colima 104,Aguascalientes,,Mexico,20280,200.0,2021-03-31,Professional Member,
+100018,Ramsey,Stephen,Z-Block No 59,Chennai,TN,India,600040,200.0,2021-08-21,Professional Member,
+100019,Xiao-Hui,Michael,"Unit B-E F19 XinMei Union Square",Shanghai,,China,200120,500.0,2021-03-30,Corporate Member,"SCOR-P, CLTD, CSCP, PMP"
+100020,He,Jan,5055 Heather Leigh Avenue,Mississauga,ON,Canada,L5V 2R6,200.0,2021-08-13,Professional Member,
+100021,Wisner,Ray,Chemin 15F,Vernier,,Switzerland,1214,200.0,2022-06-02,Professional Member,
+100022,Denturck,Bill,Hermeslaan 7,DIEGEM,,Belgium,1831,100.0,2021-11-29,Student Associate,
+100023,Arnout,Marco,Septestraat 27,MORTSEL,,Belgium,2640,100.0,2021-06-30,Student Associate,CLTD
+100024,Kopp,Victor,P.O. Box,Basel,,Switzerland,4002,100.0,2023-05-18,Student Associate,
+100025,Villarruel Enriquez,Bep,Pez Austral 3625,Guadalajara,JAL,Mexico,45070,200.0,2021-08-28,Professional Member,
+100026,Marchant,René,"303 - 615 North Road",Coquitlam,BC,Canada,V3J 1P1,200.0,2021-06-27,Professional Member,"PMP, CLTD"
+100027,de Alava Casado,Christophe,Emilio Arrieta 23,Pamplona,,Spain,31002,500.0,2022-07-13,Corporate Member,
+100028,Boaz,Isobel,383 Elgin St,Brantford,ON,Canada,N3S 7P5,200.0,2021-03-26,Professional Member,
+100029,Koshy,Rene,"8 Temasek Boulevard #7",Singapore,,Singapore,,200.0,2021-04-29,Professional Member,
+100030,Lee,Chie Shin,"P O Box 112-066",Auckland,,New Zealand,1061,100.0,2021-06-28,Student Associate,"CSCP, CPIM, PMP"
+100031,Sanseau,Jose,"5 rue de la Division Leclerc","LES LOGES EN JOSAS",,France,78350,100.0,2021-04-30,Student Associate,
+100032,Ciorma,Frans,"775 Steeles Ave West Apt. 1111",Toronto,ON,Canada,M2R 2S8,100.0,2021-08-01,Student Associate,
+100033,Peron,Jasja,Rue des Saars 87,Neuchâtel,,Switzerland,2000,200.0,2022-09-07,Professional Member,
+100034,Worrell,Travis,45 Kensington Rd,Essex,,United Kingdom,RM7 9DA,200.0,2021-08-08,Professional Member,
+100035,Bianco,Richard,13459 Cedar Way,Maple Ridge,BC,Canada,V4R 2T4,200.0,2023-01-02,Professional Member,
+100036,McKnight,Gangesh,Rossinistraat 18,Hulst,,Netherlands,4561 VP,100.0,2021-06-05,Student Associate,"CSCP, CPIM"
+100037,Bricks,Shari,1370 Don Mills Rd,Toronto,ON,Canada,M3B 3N7,200.0,2020-03-10,Professional Member,
+100038,Kim,Nam-Su,"1502-1901 Hosumaeul Humansia APT Dongbaek-dong Kiheung-gu",Yongin-shi,,"Korea, Republic of",446-744,200.0,2021-07-05,Professional Member,"CLTD, PMP"
+100039,Venghatachari,Ramachandharan,105 Vars Fantasy,Bangalore,Karnataka,India,560008,200.0,2022-03-21,Professional Member,
+100040,Lim,SooChing,"A-6-08 Sri Teratai Apartment","Bandar Puchong Jaya",Selangor,Malaysia,47100,200.0,2021-08-08,Professional Member,"SCOR-P, CLTD"
+100041,Hagen,Rien,Softwareweg 4,Amersfoort,,Netherlands,3821 BC,100.0,2021-06-28,Student Associate,
+100042,Li,Xihan,"No.7 Xingsheng Street Beijing Economic",Beijing,,China,100176,200.0,2021-03-26,Professional Member,"CPL, CSCP"
+100043,Acheson,Margaret,"#209-1610 Gordon Drive",Kelowna,BC,Canada,V1Y 3G9,200.0,2021-12-13,Professional Member,PMP
+100044,Rojo,Carlo,"Golden Mile Business Park SEZ",Carmona,Cavite,Philippines,4116,200.0,2020-07-16,Professional Member,
+100045,Taweeskulchai,Winai,"41/8 Rama3 Rd Soi 59",Bangkok,,Thailand,10120,200.0,2021-03-02,Professional Member,"CSCP, CPIM"
+100046,Khairullah,Ashraf,7113 CHATHAM COURT,Mississauga,ON,Canada,L5N 8R1,200.0,2021-08-05,Professional Member,
+100047,Lam,Francis,"Flat C 15/F Block 3","Hong Kong NT",,Hong Kong,,200.0,2021-06-15,Professional Member,CSCMP
+100048,Escalante,Edgardo,"Av. Magdalena #312 - Depto 606","Mexico City",DIF,Mexico,3100,200.0,2021-09-16,Professional Member,
+100049,Kenderov,Alexander,"Mairia Luisa 91B",Sofia,,Bulgaria,1202,100.0,2021-02-21,Student Associate,CPCM
+100050,de Lima,"Henrique Ramos C","Rua Cenno Sbrighi 170 Edificio. 11","Agua Branca",SP,Brazil,05036-010,100.0,2021-11-22,Student Associate,
+100051,Long,David,11 Brine Rd,Nantwich,Cheshire,United Kingdom,CW5 7BA,200.0,2023-07-11,Professional Member,
+100053,Calvo Urdiales,Jesus,"San Millán de la Cogolla 26 6-A",Madrid,,Spain,28050,1000.0,2021-10-16,Student Associate,
+100054,Tan,Jenny,1 Harbour Front Place,SINGAPORE,,Singapore,98633,500.0,2021-10-16,Corporate Member,CPSD
+100055,Koh,Joyce,1 Harbour Front Place,SINGAPORE,,Singapore,98633,500.0,2021-10-23,Corporate Member,
+100056,Thakur,De Larbre,"SF-9 Sri Sai Paradise",Bangalore,KRN,India,560061,200.0,2021-09-29,Professional Member,
+100057,Figueroa Guerra,"Carlos Fabrizio",1174 McDowell Crescent,Milton,ON,Canada,L9T 6R6,200.0,2023-08-08,Professional Member,
+100058,Stack,Audette,170 Laurier Ave W,Ottawa,ON,Canada,K1P 5V5,500.0,2021-09-22,Corporate Member,CPSM
+100059,Forrest-Canivet,Young,70 Carisbrooke Ct,Brampton,ON,Canada,L6S 3K1,200.0,2022-03-14,Professional Member,
+100060,Lindfors,"D Souza","Industrivägen 1","VÅRGÅRDA",,Sweden,447 81,200.0,2021-01-11,Professional Member,
+100061,Eckert,Rohidasbhai,"PO Box 1147",Putzbrunn,,Germany,85636,500.0,2021-12-27,Corporate Member,"SCOR-P, CLTD"
+100063,Vanderniet,Bothma,"44-1250 Jalna Blvd",London,ON,Canada,N6E 2W4,200.0,2021-11-05,Professional Member,
+100064,Silcock,Struys,"PO Box 297",Brussels,ON,Canada,N0G 1H0,200.0,2021-11-11,Professional Member,
+100065,Simoneau,"Van Laethem",101 Roland Therrien,Longueuil,QC,Canada,J4H 4B9,200.0,2021-09-18,Professional Member,
+100066,Steenberg,"Suarez Moreno","Hamm Moor Lane",Weybridge,,United Kingdom,KT15 2SE,200.0,2021-11-20,Professional Member,
+100067,Dorey,Lin,"52 La Rue Mills Road",Mallorytown,ON,Canada,K0E 1R0,200.0,2021-07-31,Professional Member,
+100068,Ramsay,Jones,"785 Petrolia Line MC-C024",Sarnia,ON,Canada,N7T 8C7,500.0,2021-05-31,Corporate Member,"CSCP, CLTD"
+100069,Corda,Wu,66 Carsdale Dr,Winnipeg,MB,Canada,R2V 4W8,500.0,2021-12-01,Corporate Member,
+100070,Lam,Salih,4225 Kincaid St,Burnaby,BC,Canada,V5G 4P5,200.0,2021-03-13,Professional Member,
+100071,van Haelst-Kuijf,Friesen,,Kockengen,,Netherlands,3628 AS,100.0,2021-03-13,Student Associate,
+100072,Jansen,Sadler,,Lochem,,Netherlands,7241 SW,100.0,2021-08-09,Student Associate,
+100073,Rousse,Lee,"Route de Cambounet-sur-Sor",SOUAL,,France,81580,100.0,2021-05-10,Student Associate,CLTD
+100074,Dunsmore,Sanchez,5200 Orbitor Drive,Mississauga,ON,Canada,L4W 5B4,200.0,2007-11-29,Professional Member,
+100075,Carlier,Phillips,"42 rue Felix Duchasseint",LEZOUX,,France,63190,100.0,2021-01-09,Student Associate,
+100076,Fraser,Juckler,"PO Box 64",Toronto,ON,Canada,M5G 1Z3,200.0,2021-01-18,Professional Member,
+100077,Dominguez,Bastien,"Rómulo Garza # 300","San Nicolás de los Garza",NLE,Mexico,66470,200.0,2021-05-09,Professional Member,"CSCP, CLTD"
+100078,Jansen,Gopalakrishnan,"Nijenkamp 72",DRUTEN,,Netherlands,6651 HC,100.0,2021-03-14,Student Associate,
+100079,Terweijden,Cloutier,"Hoogstraat 18",Hilversum,,Netherlands,1211 JM,100.0,2021-06-02,Student Associate,CPSM
+100080,Takeuchi,Bellande,435 Plessis Rd,Springfield,MB,Canada,R3X 1W9,200.0,2021-02-17,Professional Member,
+100081,St-Germain,Poulin,600 Dr Frederick Philips,Saint-Laurent,QC,Canada,H4M 2S9,500.0,2021-10-23,Corporate Member,"CPIM, CSCP, CLTD"
+100082,Thakur,De Larbre,"SF-9 Sri Sai Paradise",Bangalore,KRN,India,560061,200.0,2021-10-28,Professional Member,
